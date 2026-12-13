@@ -1,22 +1,10 @@
-- repo: opensuse_leap_15_5
-  subrepo: updates/backports
-  srcname: bluetuith
-  visiblename: bluetuith
-  version: 0.1.7
-  origversion: 0.1.7-bp155.2.3.1
-  status: outdated
-  summary: A TUI bluetooth manager for Linux
-  licenses:
-    - MIT
-  categories:
-    - Hardware/Mobile
-- repo: opensuse_leap_15_5
+- repo: opensuse_leap_15_6
   subrepo: main/oss
   srcname: bluetuith
   visiblename: bluetuith
-  version: 0.1.3
-  origversion: 0.1.3-bp155.1.8
-  status: legacy
+  version: 0.1.7
+  origversion: 0.1.7-bp156.1.13
+  status: outdated
   summary: A TUI bluetooth manager for Linux
   licenses:
     - MIT
@@ -95,6 +83,19 @@
   version: 0.2.6
   origversion: 0.2.6-r7
   status: outdated
+  summary: TUI-based bluetooth connection manager
+  maintainers:
+    - me@adamthiede.com
+  licenses:
+    - MIT
+- repo: alpine_3_25
+  subrepo: community
+  srcname: bluetuith
+  binname: bluetuith
+  visiblename: bluetuith
+  version: 0.2.7
+  origversion: 0.2.7-r2
+  status: newest
   summary: TUI-based bluetooth connection manager
   maintainers:
     - me@adamthiede.com
@@ -445,6 +446,17 @@
     - katexochen0@gmail.com
   licenses:
     - MIT
+- repo: nix_stable_26_11
+  srcname: bluetuith
+  visiblename: bluetuith
+  version: 0.2.7
+  origversion: null
+  status: newest
+  summary: TUI-based Bluetooth connection manager
+  maintainers:
+    - katexochen0@gmail.com
+  licenses:
+    - MIT
 - repo: nix_unstable
   srcname: bluetuith
   visiblename: bluetuith
@@ -456,12 +468,24 @@
     - katexochen0@gmail.com
   licenses:
     - MIT
-- repo: opensuse_leap_15_6
+- repo: opensuse_leap_15_5
   subrepo: main/oss
   srcname: bluetuith
   visiblename: bluetuith
+  version: 0.1.3
+  origversion: 0.1.3-bp155.1.8
+  status: legacy
+  summary: A TUI bluetooth manager for Linux
+  licenses:
+    - MIT
+  categories:
+    - Hardware/Mobile
+- repo: opensuse_leap_15_5
+  subrepo: updates/backports
+  srcname: bluetuith
+  visiblename: bluetuith
   version: 0.1.7
-  origversion: 0.1.7-bp156.1.13
+  origversion: 0.1.7-bp155.2.3.1
   status: outdated
   summary: A TUI bluetooth manager for Linux
   licenses:
